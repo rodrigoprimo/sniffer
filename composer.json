@@ -1,6 +1,6 @@
 {
   "name": "ayeo/sniffer",
-  "type": "library",
+  "type": "phpcodesniffer-standard",
   "license": "MIT",
   "authors": [
     {
